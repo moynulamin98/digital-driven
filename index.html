@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="description" content="Digital Driven is a Manchester-based digital marketing agency. We build your website free — you only pay £12/month hosting if you keep it. Web design, SEO and social media marketing for local businesses across the UK." />
+    <link rel="canonical" href="https://digitaldriven.co.uk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Digital Driven" />
+    <meta property="og:title" content="Digital Driven — Web Design, SEO &amp; Social Media Marketing" />
+    <meta property="og:description" content="Digital Driven is a Manchester-based digital marketing agency. We build your website free — you only pay £12/month hosting if you keep it. Web design, SEO and social media marketing for local businesses across the UK." />
+    <meta property="og:url" content="https://digitaldriven.co.uk/" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="data:," />
     <title>Digital Driven — Web Design, SEO &amp; Social Media Marketing</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -336,25 +343,91 @@
         .reveal{opacity:1;transform:none;transition:none}
         *{transition-duration:.01ms!important}
       }
+        </style>
+    <style>
+      /* ---------- Inner pages (additions in the same design system) ---------- */
+      .nav-links a.active{color:var(--text);background:rgba(255,255,255,.07)}
+      .page-hero{padding:150px 0 74px;background:var(--bg-2);overflow:hidden}
+      .page-hero .hero-ctas{justify-content:flex-start}
+      .page-hero .hero-note{justify-content:flex-start}
+      .page-title{font-family:var(--font-display);font-weight:800;letter-spacing:-.03em;font-size:clamp(2.15rem,5.6vw,3.55rem);line-height:1.09;margin-bottom:20px;max-width:840px}
+      .page-title .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+      .page-sub{font-size:clamp(1.03rem,2.2vw,1.22rem);color:var(--muted);max-width:680px;margin-bottom:36px}
+      .page-sub strong{color:var(--text)}
+      .check-grid{display:grid;gap:16px;grid-template-columns:1fr}
+      @media(min-width:860px){.check-grid{grid-template-columns:repeat(2,1fr)}}
+      .check-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px}
+      .check-card h3{font-family:var(--font-display);font-weight:700;font-size:1.22rem;letter-spacing:-.02em;margin-bottom:8px}
+      .check-card>p{color:var(--muted);font-size:.99rem}
+      .check-card ul{list-style:none;display:grid;gap:11px;margin-top:16px}
+      .check-card ul li{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.98rem}
+      .check-card ul li svg{width:17px;height:17px;flex:none;margin-top:4px;color:var(--cyan)}
+      .prose{max-width:820px}
+      .prose p{color:var(--muted);font-size:1.05rem;margin-bottom:18px}
+      .prose p strong{color:var(--text)}
+      .prose p:last-child{margin-bottom:0}
+      @media(min-width:820px){.foot-grid{grid-template-columns:1.5fr 1fr 1fr 1.25fr}}
+      .form-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:34px}
+      .enquiry-form{display:grid;gap:18px}
+      .form-row{display:grid;gap:18px}
+      @media(min-width:760px){.form-row{grid-template-columns:1fr 1fr}}
+      .field{display:grid;gap:8px}
+      .field label{font-family:var(--font-display);font-weight:600;font-size:.95rem}
+      .field input,.field select,.field textarea{background:var(--bg-2);border:1px solid var(--line-strong);border-radius:14px;color:var(--text);font-family:var(--font-body);font-size:1rem;padding:14px 16px;min-height:52px;width:100%}
+      .field textarea{min-height:120px;resize:vertical}
+      .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--violet);outline-offset:1px}
+      .form-note{color:var(--muted-2);font-size:.9rem}
     </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://digitaldriven.co.uk/#organization",
+      "name": "Digital Driven",
+      "url": "https://digitaldriven.co.uk/",
+      "email": "hello@digitaldriven.co.uk",
+      "telephone": "+44 7964 854151"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://digitaldriven.co.uk/#localbusiness",
+      "name": "Digital Driven",
+      "url": "https://digitaldriven.co.uk/",
+      "email": "hello@digitaldriven.co.uk",
+      "telephone": "+44 7964 854151",
+      "areaServed": "UK",
+      "priceRange": "££",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manchester",
+        "addressCountry": "GB"
+      },
+      "parentOrganization": {
+        "@id": "https://digitaldriven.co.uk/#organization"
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body>
 
     <!-- ================= NAV ================= -->
     <header class="nav" id="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="#top" aria-label="Digital Driven home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 9.5 6.5 13 13l2.2-3.4L20 17"/><path d="M3 20.5h18"/></svg>
-          </span>
+        <a class="brand" href="index.html" aria-label="Digital Driven home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 9.5 6.5 13 13l2.2-3.4L20 17"/><path d="M3 20.5h18"/></svg></span>
           <span>Digital<em>Driven</em></span>
         </a>
         <nav class="nav-links" aria-label="Main">
-          <a href="#services">Services</a>
-          <a href="#work">Our Work</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#faq">FAQ</a>
-          <a href="#contact">Contact</a>
+          <a href="web-design.html">Web Design</a>
+          <a href="seo.html">SEO</a>
+          <a href="social-media.html">Social Media</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
         </nav>
         <a class="btn btn-primary btn-sm nav-cta" href="https://wa.me/447964854151?text=Hi%20Digital%20Driven%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free website</a>
         <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -362,15 +435,16 @@
         </button>
       </div>
       <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-        <a href="#services">Services</a>
-        <a href="#work">Our Work</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="seo.html">SEO</a>
+        <a href="social-media.html">Social Media</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
 
-    <!-- ================= HERO ================= -->
+<!-- ================= HERO ================= -->
     <section class="hero" id="top">
       <div class="hero-bg" aria-hidden="true">
         <div class="hero-grid"></div>
@@ -452,6 +526,8 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Your real services, photos and reviews — no generic filler</li>
             </ul>
             <div class="price-tag"><b>£0 to build</b> · then £12/month hosting if you keep it</div>
+            <a class="card-link" href="web-design.html">Explore web design
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
           <article class="bento-card reveal d1">
@@ -465,7 +541,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Google Business Profile setup</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> On-page optimisation</li>
             </ul>
-            <a class="card-link" href="#contact">Get in touch for a quote
+            <a class="card-link" href="seo.html">Explore SEO services
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
@@ -480,7 +556,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Designed posts in your branding</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Built around your services and area</li>
             </ul>
-            <a class="card-link" href="#contact">Get in touch for a quote
+            <a class="card-link" href="social-media.html">Explore social media marketing
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
@@ -496,6 +572,8 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Small updates handled for you</li>
             </ul>
             <div class="price-tag"><b>£12/month</b> · everything included</div>
+            <a class="card-link" href="pricing.html">See how pricing works
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
         </div>
       </div>
@@ -643,7 +721,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Google Business Profile</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Clear plan before you commit</li>
             </ul>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="contact.html">Get in touch</a>
           </div>
           <div class="price-card reveal d2">
             <h3>Social Media Marketing</h3>
@@ -655,7 +733,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Content created and posted for you</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Shaped around your services</li>
             </ul>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="contact.html">Get in touch</a>
           </div>
         </div>
       </div>
@@ -726,25 +804,29 @@
       </div>
     </section>
 
-    <!-- ================= FOOTER ================= -->
+        <!-- ================= FOOTER ================= -->
     <footer>
       <div class="wrap">
         <div class="foot-grid">
           <div class="foot-brand">
-            <a class="brand" href="#top" aria-label="Digital Driven home">
-              <span class="brand-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 9.5 6.5 13 13l2.2-3.4L20 17"/><path d="M3 20.5h18"/></svg>
-              </span>
+            <a class="brand" href="index.html" aria-label="Digital Driven home">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 9.5 6.5 13 13l2.2-3.4L20 17"/><path d="M3 20.5h18"/></svg></span>
               <span>Digital<em>Driven</em></span>
             </a>
             <p>Digital marketing for local businesses. Websites built free, SEO and social media marketing that brings customers in.</p>
           </div>
           <div class="foot-col">
             <h4>Services</h4>
-            <a href="#services">Web Design</a>
-            <a href="#services">SEO</a>
-            <a href="#services">Social Media Marketing</a>
-            <a href="#services">Hosting &amp; Maintenance</a>
+            <a href="web-design.html">Web Design</a>
+            <a href="seo.html">SEO</a>
+            <a href="social-media.html">Social Media Marketing</a>
+            <a href="pricing.html">Hosting &amp; Maintenance</a>
+          </div>
+          <div class="foot-col">
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="contact.html">Contact</a>
           </div>
           <div class="foot-col">
             <h4>Get in touch</h4>
@@ -769,14 +851,10 @@
     <script>
       (function(){
         var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        /* Nav scroll state */
         var nav = document.getElementById("nav");
         function onScroll(){ nav.classList.toggle("scrolled", window.scrollY > 24); }
         window.addEventListener("scroll", onScroll, { passive:true });
         onScroll();
-
-        /* Mobile menu */
         var burger = document.getElementById("burger");
         var menu = document.getElementById("mobileMenu");
         burger.addEventListener("click", function(){
@@ -789,16 +867,10 @@
             burger.setAttribute("aria-expanded", "false");
           });
         });
-
-        /* Marquee: duplicate content for a seamless loop */
         var track = document.getElementById("marqueeTrack");
-        track.innerHTML += track.innerHTML;
-
-        /* Scroll reveals — with a timed fallback so content is never left hidden */
+        if (track) { track.innerHTML += track.innerHTML; }
         var revealEls = document.querySelectorAll(".reveal");
-        function revealAll(){
-          revealEls.forEach(function(el){ el.classList.add("in"); });
-        }
+        function revealAll(){ revealEls.forEach(function(el){ el.classList.add("in"); }); }
         if ("IntersectionObserver" in window && !reduceMotion) {
           var io = new IntersectionObserver(function(entries){
             entries.forEach(function(e){
@@ -807,11 +879,7 @@
           }, { threshold: 0.08, rootMargin: "0px 0px 120px 0px" });
           revealEls.forEach(function(el){ io.observe(el); });
           setTimeout(revealAll, 3500);
-        } else {
-          revealAll();
-        }
-
-        /* Animated counters */
+        } else { revealAll(); }
         function animateCount(el){
           var target = parseInt(el.getAttribute("data-target"), 10);
           if (reduceMotion || isNaN(target)) { el.textContent = target; return; }
@@ -828,7 +896,7 @@
         var counters = document.querySelectorAll(".count");
         var counted = [];
         function runCounter(c){ if (counted.indexOf(c) === -1) { counted.push(c); animateCount(c); } }
-        if ("IntersectionObserver" in window) {
+        if ("IntersectionObserver" in window && counters.length) {
           var cio = new IntersectionObserver(function(entries){
             entries.forEach(function(e){
               if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); }
@@ -836,11 +904,7 @@
           }, { threshold: 0.4 });
           counters.forEach(function(c){ cio.observe(c); });
           setTimeout(function(){ counters.forEach(runCounter); }, 3500);
-        } else {
-          counters.forEach(runCounter);
-        }
-
-        /* Bento spotlight follows the pointer */
+        } else { counters.forEach(runCounter); }
         if (window.matchMedia("(pointer: fine)").matches && !reduceMotion) {
           document.querySelectorAll(".bento-card").forEach(function(card){
             card.addEventListener("pointermove", function(ev){
@@ -850,8 +914,6 @@
             });
           });
         }
-
-        /* FAQ accordion */
         document.querySelectorAll(".faq-item").forEach(function(item){
           var q = item.querySelector(".faq-q");
           var a = item.querySelector(".faq-a");
